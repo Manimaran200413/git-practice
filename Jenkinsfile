@@ -10,7 +10,7 @@ pipeline {
             steps {
                 sshagent(['nginx-server']) {
                     sh '''
-                        scp -o StrictHostKeyChecking=no -r * ubuntu@43.204.237.45 :/usr/share/nginx/html/
+                        scp -o StrictHostKeyChecking=no -r * ubuntu@43.204.237.45:/usr/share/nginx/html/
                     '''
                 }
             }
